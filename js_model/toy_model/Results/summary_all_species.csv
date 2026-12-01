@@ -1,0 +1,4 @@
+"species","type","maxent_auc","cor_with_true_suitability","current_aoh_km2","bau_aoh_km2","nature_protection_aoh_km2","reforestation_aoh_km2","bioenergy_aoh_km2"
+"Toyus sylvaticus","forest specialist",0.7923,0.885,79170.5444186262,53733.7805282915,75829.6634520522,93605.8269488897,52713.536030527
+"Toyus campestris","open-country generalist",0.6958,0.83,86736.9165158918,111088.786560977,98808.9419585525,70941.5323157188,119644.220329113
+"Toyus palustris","wetland specialist",0.7901,0.806,11033.3837760115,7788.28130515607,9713.10722412628,9191.38296609098,9713.10722412628
